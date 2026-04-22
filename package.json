@@ -1,0 +1,16 @@
+{
+  "name": "react-compiler-symbol-loc-repro",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal repro: babel-plugin-react-compiler emits AST nodes with loc: Symbol() that violate Babel's node-type contract and can't cross V8 structured-clone boundaries.",
+  "scripts": {
+    "repro": "node repro.js"
+  },
+  "dependencies": {
+    "@babel/core": "^7.26.0",
+    "@babel/preset-env": "^7.26.0",
+    "@babel/preset-react": "^7.26.0",
+    "@babel/preset-typescript": "^7.26.0",
+    "babel-plugin-react-compiler": "^1.0.0"
+  }
+}
